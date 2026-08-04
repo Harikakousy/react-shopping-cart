@@ -1,0 +1,9 @@
+:root {
+  font-family: Arial, Helvetica, sans-serif;
+  color-scheme: light;
+  background: #f5f7fb;
+}
+
+html {
+  scroll-behavior: smooth;
+}
